@@ -1,16 +1,11 @@
-# first_app
+Hii! My name is Gabriella i'm 14 years old and I'm from Kenya! I'm an SDG Champion, Championing SDG 9, 14, and 15. And I really Love Animals!
 
-A new Flutter project.
+My Project is an app called Save the sea The app is designed to educate people on the dangers of using plastc and throwing it n the sea.
 
-## Getting Started
+I'm an animal avocate, advocating for animal rights and wellfare. This proect is based on SDG 14 (Life below water).
 
-This project is a starting point for a Flutter application.
+I made my Project with Dart, flutter, and android studio. 
 
-A few resources to get you started if this is your first Flutter project:
+This project was quite challenging to me, because this was my first time usng dart as it was a diffrent language than the rest, it was also my first time using flutter. I learned that everything is possible if we dont give up. I learned to engage a lot of critical thinking and problem solving skills.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+[![Athena Award Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Faward.athena.hackclub.com%2Fapi%2Fbadge)](https://award.athena.hackclub.com?utm_source=readme)
